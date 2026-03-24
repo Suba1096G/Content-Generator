@@ -1,0 +1,8 @@
+Verifying Instagram Access Token...
+DEBUG: FB Graph /me Status: 400
+DEBUG: FB Graph /me Body: {"error":{"message":"Invalid OAuth access token - Cannot parse access token","type":"OAuthException","code":190,"fbtrace_id":"AH1i2RQxqRuYdMCW7P6dzGC"}}
+DEBUG: IG Basic /me Status: 200
+DEBUG: IG Basic /me Body: {"id":"26879092598340907","username":"keerthi.3164791"}
+DEBUG: Response Status: 400
+DEBUG: Response Body: {"error":{"message":"Invalid OAuth access token - Cannot parse access token","type":"OAuthException","code":190,"fbtrace_id":"AFhjpy1zBOGP5383mA5vfcW"}}
+Verification failed: Error fetching FB pages: Invalid OAuth access token - Cannot parse access token
